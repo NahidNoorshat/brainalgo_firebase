@@ -9,7 +9,7 @@ export const metadata = {
 
 export default function ContactPage() {
   return (
-    <div className="bg-background">
+    <div className="bg-background flex-grow">
        <section className="py-16 md:py-24">
         <div className="container max-w-7xl text-center">
           <p className="text-base font-semibold text-accent">Get In Touch</p>

@@ -14,7 +14,7 @@ export default function AboutPage() {
   const aboutImage = PlaceHolderImages.find(img => img.id === 'about-us-image');
 
   return (
-    <div className="bg-background">
+    <div className="bg-background flex-grow">
       {/* Hero Section */}
       <section className="py-16 md:py-24">
         <div className="container max-w-7xl text-center">

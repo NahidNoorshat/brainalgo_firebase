@@ -11,7 +11,7 @@ export default function Home() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero-background');
   
   return (
-    <div className="flex flex-col">
+    <div className="flex flex-col flex-grow">
       {/* Hero Section */}
       <section className="relative h-[60vh] min-h-[500px] w-full flex items-center justify-center text-center text-white">
         {heroImage && (

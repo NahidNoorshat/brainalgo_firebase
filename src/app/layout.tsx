@@ -36,7 +36,7 @@ export default function RootLayout({
         )}
       >
         <Header />
-        <div className="flex-grow">{children}</div>
+        <div>{children}</div>
         <Footer />
         <Toaster />
       </body>

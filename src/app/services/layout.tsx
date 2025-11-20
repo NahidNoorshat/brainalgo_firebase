@@ -13,7 +13,7 @@ export default function ServicesLayout({
   const pathname = usePathname();
 
   return (
-    <div className="container max-w-7xl py-8 md:py-12">
+    <div className="container max-w-7xl py-8 md:py-12 flex-grow">
       <div className="grid md:grid-cols-4 gap-8">
         <aside className="md:col-span-1">
           <div className="sticky top-24">

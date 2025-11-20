@@ -12,7 +12,7 @@ export const metadata = {
 
 export default function PortfolioPage() {
   return (
-    <div className="bg-background">
+    <div className="bg-background flex-grow">
       {/* Hero Section */}
       <section className="py-16 md:py-24">
         <div className="container max-w-7xl text-center">
