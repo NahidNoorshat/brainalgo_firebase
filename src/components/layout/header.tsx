@@ -8,7 +8,7 @@ import { Menu, X } from 'lucide-react';
 import { NAV_LINKS } from '@/lib/constants';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
-import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import { Sheet, SheetContent, SheetTitle, SheetTrigger } from '@/components/ui/sheet';
 import { Logo } from '@/components/logo';
 
 export function Header() {
@@ -58,6 +58,7 @@ export function Header() {
                      </Button>
                    </SheetTrigger>
                 </div>
+                <SheetTitle className="sr-only">Mobile Navigation Menu</SheetTitle>
                 <nav className="flex flex-col gap-4 p-4 flex-1">
                   {NAV_LINKS.map((link) => (
                     <Link
